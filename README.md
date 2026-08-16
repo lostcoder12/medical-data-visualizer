@@ -1,4 +1,3 @@
-````markdown
 # Medical Data Visualizer 🏥📊
 
 A Python data analysis and visualization project built as part of the **freeCodeCamp Data Analysis with Python Certification**.
